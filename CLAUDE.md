@@ -385,3 +385,40 @@ The active skill lives at `~/.claude/skills/gstack/`. After making changes:
 Or copy the binaries directly:
 - `cp browse/dist/browse ~/.claude/skills/gstack/browse/dist/browse`
 - `cp design/dist/design ~/.claude/skills/gstack/design/dist/design`
+
+## gstack
+
+Use the `/browse` skill from gstack for all web browsing. Never use `mcp__claude-in-chrome__*` tools.
+
+Available skills:
+- `/office-hours` — YC Office Hours: startup diagnostic + builder brainstorm
+- `/plan-ceo-review` — CEO-level plan review
+- `/plan-eng-review` — Engineering-level plan review
+- `/plan-design-review` — Design-level plan review
+- `/design-consultation` — Design system from scratch
+- `/design-shotgun` — Visual design exploration
+- `/design-html` — HTML/CSS design generation
+- `/review` — PR review
+- `/ship` — Ship workflow
+- `/land-and-deploy` — Merge → deploy → canary verify
+- `/canary` — Post-deploy monitoring loop
+- `/benchmark` — Performance regression detection
+- `/browse` — Headless browser for QA and dogfooding
+- `/connect-chrome` — Headed Chrome with side panel
+- `/qa` — QA testing workflow
+- `/qa-only` — Report-only QA (no fixes)
+- `/design-review` — Design audit + fix loop
+- `/setup-browser-cookies` — Browser cookie setup
+- `/setup-deploy` — One-time deploy config
+- `/retro` — Retrospective
+- `/investigate` — Systematic root-cause debugging
+- `/document-release` — Post-ship doc updates
+- `/codex` — Multi-AI second opinion via OpenAI Codex CLI
+- `/cso` — OWASP Top 10 + STRIDE security audit
+- `/autoplan` — Auto-review pipeline: CEO → design → eng
+- `/careful` — Careful mode
+- `/freeze` — Freeze mode
+- `/guard` — Guard mode
+- `/unfreeze` — Unfreeze mode
+- `/gstack-upgrade` — Upgrade gstack
+- `/learn` — Learning mode
